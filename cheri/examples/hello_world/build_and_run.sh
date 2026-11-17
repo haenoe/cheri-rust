@@ -3,6 +3,8 @@
 CHERIOT_LLVM_PROJECT_PATH=${CHERIOT_SYSROOT_DIR:-"../../../build/host/llvm/"}
 CHERIOT_RUSTC_PATH="../../../build/host/stage1/bin/rustc"
 
+PATH="$PATH:$(git rev-parse --show-toplevel)/build/host/stage1-tools-bin"
+
 # Assumptions: you already have compiled the compiler. You also have cargo, git, xmake, a CHERIoT simulator and CHERIoT LLVM with clang.
 set -x
 

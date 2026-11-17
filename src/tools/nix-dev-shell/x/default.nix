@@ -61,12 +61,12 @@ stdenv.mkDerivation (self: {
         pkg-config
         cmake
         ninja
-        stdenv.cc
+        # stdenv.cc
       ];
       ldLib = [
         openssl
         zlib
-        stdenv.cc.cc.lib
+        # stdenv.cc.cc.lib
       ];
     };
     cacert = "${cacert}/etc/ssl/certs/ca-bundle.crt";

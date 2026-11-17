@@ -560,7 +560,7 @@ impl CommandLineStep for Llvm {
         if link_shared {
             cfg.define("LLVM_LINK_LLVM_DYLIB", "ON");
             // Keep the pre-LLVM23 behavior for now.
-            cfg.define("LLVM_VERSIONED_DYLIB_NAME_ON_DARWIN", "OFF");
+            cfg.define("LLVM_VERSIONED_DYLIB_NAME_ON_DARWIN", "ON");
         }
 
         if (target.starts_with("csky")
